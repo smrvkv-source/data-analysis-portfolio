@@ -37,8 +37,11 @@ The dashboard tracks:
 - Vehicle Sales Volume
 
 ## Dashboard Preview
+![Automative sales Dashboard]
+https://github.com/smrvkv-source/data-analysis-portfolio/blob/main/Screenshot%202026-12-04%20100707.png
 
-![Automotive Sales Dashboard](Dashboard_Screenshot.png)
+## Download the complete Excel Dashboard 
+https://github.com/smrvkv-source/data-analysis-portfolio/blob/main/PRERNA_MOTORS%20SALES%20DATA.xlsx
 
 ## Business Questions Answered
 
